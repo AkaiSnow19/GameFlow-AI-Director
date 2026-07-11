@@ -1,0 +1,46 @@
+# Dependencies and generated builds
+node_modules/
+dist/
+coverage/
+.vite/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local AI models and workflow caches
+/models/
+/checkpoints/
+/comfyui/
+*.gguf
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+
+# Local project data, private imports, and generated handoffs
+/.gameflow/
+/private-assets/
+/uploads/
+/outputs/
+/exports/
+/artifacts/
+/tmp/
+*.sqlite
+*.sqlite3
+*.db
+
+# Logs and editor/OS files
+*.log
+.dev-server.*
+vite.*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
